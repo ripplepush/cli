@@ -1,6 +1,6 @@
 # Ripple CLI
 
-Send notifications to your devices from any terminal or script, and read and manage your [Ripple](https://ripple.do) messages.
+The CLI for [Ripple](https://ripple.do), the notification service at ripple.do: send notifications from scripts, servers, and CI, and read and manage your messages.
 
 ## Install
 
@@ -50,4 +50,4 @@ When a newer Ripple is out, the CLI says so at the end of a command, at most onc
 
 ## Learn more
 
-The [CLI guide](https://ripple.do/docs/cli-reference) covers every command, scripting with `--json`, and exit codes.
+The [CLI guide](https://ripple.do/docs/cli) covers every command, scripting with `--json`, and exit codes.
